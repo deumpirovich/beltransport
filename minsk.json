@@ -1,5 +1,5 @@
 {
-  "updatedAt": "24.11.2026 09:53",
+  "updatedAt": "01.12.2026 09:43",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -16679,10 +16679,10 @@
       "year": "2018",
       "model": "МАЗ-107",
       "park": "ТП1",
-      "garageNumber": "26141",
+      "garageNumber": "13412",
       "factoryNumber": "",
       "livery": "жёлтый",
-      "noteHtml": "",
+      "noteHtml": "⇐ 26141",
       "gray": {}
     },
     {
