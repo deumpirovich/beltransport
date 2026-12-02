@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01.12.2026 09:43",
+  "updatedAt": "02.12.2026 21:07",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -22098,18 +22098,6 @@
       "gray": {}
     },
     {
-      "type": "Троллейбус",
-      "vehicleNumber": "5605",
-      "year": "2011",
-      "model": "БКМ-321",
-      "park": "ТП5",
-      "garageNumber": "",
-      "factoryNumber": "А0000717",
-      "livery": "салатовый",
-      "noteHtml": "⇐ 2731",
-      "gray": {}
-    },
-    {
       "type": "Трамвай",
       "vehicleNumber": "166",
       "year": "2011",
@@ -23167,36 +23155,12 @@
     },
     {
       "type": "Троллейбус",
-      "vehicleNumber": "2215",
-      "year": "2009",
-      "model": "БКМ-321",
-      "park": "ТП2",
-      "garageNumber": "",
-      "factoryNumber": "90000346",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
       "vehicleNumber": "2243",
       "year": "2009",
       "model": "БКМ-321",
       "park": "ТП2",
       "garageNumber": "",
       "factoryNumber": "90000378",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
-      "vehicleNumber": "2244",
-      "year": "2009",
-      "model": "БКМ-321",
-      "park": "ТП2",
-      "garageNumber": "",
-      "factoryNumber": "90000382",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {}
@@ -23491,18 +23455,6 @@
     },
     {
       "type": "Троллейбус",
-      "vehicleNumber": "3069",
-      "year": "2009",
-      "model": "БКМ-321",
-      "park": "ТП3",
-      "garageNumber": "",
-      "factoryNumber": "90000467",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
       "vehicleNumber": "3070",
       "year": "2009",
       "model": "БКМ-321",
@@ -23533,18 +23485,6 @@
       "park": "ТП3",
       "garageNumber": "",
       "factoryNumber": "90000110",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
-      "vehicleNumber": "3614",
-      "year": "2009",
-      "model": "БКМ-333",
-      "park": "ТП3",
-      "garageNumber": "",
-      "factoryNumber": "90000123",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {}
@@ -23779,30 +23719,6 @@
     },
     {
       "type": "Троллейбус",
-      "vehicleNumber": "5500",
-      "year": "2009",
-      "model": "БКМ-321",
-      "park": "ТП5",
-      "garageNumber": "",
-      "factoryNumber": "90000309",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
-      "vehicleNumber": "5501",
-      "year": "2009",
-      "model": "БКМ-321",
-      "park": "ТП5",
-      "garageNumber": "",
-      "factoryNumber": "90000311",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
       "vehicleNumber": "5506",
       "year": "2009",
       "model": "БКМ-321",
@@ -23887,18 +23803,6 @@
     },
     {
       "type": "Троллейбус",
-      "vehicleNumber": "5528",
-      "year": "2009",
-      "model": "БКМ-333",
-      "park": "ТП5",
-      "garageNumber": "",
-      "factoryNumber": "90000086",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
       "vehicleNumber": "5529",
       "year": "2009",
       "model": "БКМ-321 (у/п)",
@@ -23953,18 +23857,6 @@
       "park": "ТП5",
       "garageNumber": "",
       "factoryNumber": "90000095",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
-      "vehicleNumber": "5537",
-      "year": "2009",
-      "model": "БКМ-333",
-      "park": "ТП5",
-      "garageNumber": "",
-      "factoryNumber": "90000098",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {}
@@ -24607,18 +24499,6 @@
     },
     {
       "type": "Троллейбус",
-      "vehicleNumber": "3446",
-      "year": "2008",
-      "model": "БКМ-321",
-      "park": "ТП3",
-      "garageNumber": "",
-      "factoryNumber": "80000035",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
       "vehicleNumber": "3456",
       "year": "2008",
       "model": "БКМ-321",
@@ -24637,18 +24517,6 @@
       "park": "ТП3",
       "garageNumber": "",
       "factoryNumber": "80000139",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
-      "vehicleNumber": "3471",
-      "year": "2008",
-      "model": "БКМ-321",
-      "park": "ТП3",
-      "garageNumber": "",
-      "factoryNumber": "80000144",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {}
@@ -24763,18 +24631,6 @@
     },
     {
       "type": "Троллейбус",
-      "vehicleNumber": "5460",
-      "year": "2008",
-      "model": "БКМ-321",
-      "park": "ТП5",
-      "garageNumber": "",
-      "factoryNumber": "80000132",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Троллейбус",
       "vehicleNumber": "5469",
       "year": "2008",
       "model": "БКМ-321",
@@ -24820,20 +24676,6 @@
       "livery": "салатовый",
       "noteHtml": "⇐ 3474",
       "gray": {}
-    },
-    {
-      "type": "Троллейбус",
-      "vehicleNumber": "5664",
-      "year": "2008",
-      "model": "БКМ-321",
-      "park": "ТП5",
-      "garageNumber": "",
-      "factoryNumber": "80000256",
-      "livery": "салатовый",
-      "noteHtml": "⇐ 2212",
-      "gray": {
-        "vehicleNumber": false
-      }
     },
     {
       "type": "Троллейбус",
