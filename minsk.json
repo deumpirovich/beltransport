@@ -1,5 +1,5 @@
 {
-  "updatedAt": "02.12.2026 21:07",
+  "updatedAt": "03.12.2026 09:03",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -24627,7 +24627,14 @@
       "factoryNumber": "80000121",
       "livery": "салатовый",
       "noteHtml": "",
-      "gray": {}
+      "gray": {
+        "vehicleNumber": true,
+        "year": true,
+        "model": true,
+        "park": true,
+        "factoryNumber": true,
+        "livery": true
+      }
     },
     {
       "type": "Троллейбус",

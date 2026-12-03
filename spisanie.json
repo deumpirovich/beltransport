@@ -1,5 +1,5 @@
 {
-  "updatedAt": "02.12.2026 21:04",
+  "updatedAt": "03.12.2026 09:02",
   "vehicles": [
     {
       "type": "Троллейбус",
@@ -7,9 +7,9 @@
       "year": "2009",
       "park": "ТП2",
       "licensePlate": "2215",
-      "exNumber": "90000346",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "90000346",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -20,9 +20,9 @@
       "year": "2009",
       "park": "ТП2",
       "licensePlate": "2244",
-      "exNumber": "90000382",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "90000382",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -33,9 +33,9 @@
       "year": "2009",
       "park": "ТП3",
       "licensePlate": "3069",
-      "exNumber": "90000467",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "90000467",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -46,9 +46,9 @@
       "year": "2008",
       "park": "ТП3",
       "licensePlate": "3446",
-      "exNumber": "80000035",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "80000035",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -59,9 +59,9 @@
       "year": "2008",
       "park": "ТП3",
       "licensePlate": "3471",
-      "exNumber": "80000144",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "80000144",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -72,9 +72,9 @@
       "year": "2008",
       "park": "ТП5",
       "licensePlate": "5460",
-      "exNumber": "80000132",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "80000132",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -85,9 +85,9 @@
       "year": "2009",
       "park": "ТП5",
       "licensePlate": "5500",
-      "exNumber": "90000309",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "90000309",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -98,9 +98,9 @@
       "year": "2009",
       "park": "ТП5",
       "licensePlate": "5501",
-      "exNumber": "90000311",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "90000311",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -111,9 +111,9 @@
       "year": "2010",
       "park": "ТП5",
       "licensePlate": "5605 (2731)",
-      "exNumber": "A0000717",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "A0000717",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -124,9 +124,9 @@
       "year": "2008",
       "park": "ТП5",
       "licensePlate": "5664 (2212)",
-      "exNumber": "80000256",
+      "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "80000256",
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {}
@@ -134,15 +134,23 @@
     {
       "type": "Троллейбус",
       "model": "БКМ-32100",
-      "year": "",
+      "year": "2008",
       "park": "ТП5",
-      "licensePlate": "",
+      "licensePlate": "5456",
       "exNumber": "",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "80000121",
       "writeoffDate": "11.2026",
       "note": "",
-      "gray": {}
+      "gray": {
+        "type": true,
+        "model": true,
+        "year": true,
+        "park": true,
+        "vehicleNumber": true,
+        "factoryNumber": true,
+        "writeoffDate": true
+      }
     },
     {
       "type": "Троллейбус",
