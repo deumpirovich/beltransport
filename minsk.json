@@ -1,5 +1,5 @@
 {
-  "updatedAt": "03.12.2026 09:03",
+  "updatedAt": "09.12.2026 11:31",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -24616,25 +24616,6 @@
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {}
-    },
-    {
-      "type": "Троллейбус",
-      "vehicleNumber": "5456",
-      "year": "2008",
-      "model": "БКМ-321",
-      "park": "ТП5",
-      "garageNumber": "",
-      "factoryNumber": "80000121",
-      "livery": "салатовый",
-      "noteHtml": "",
-      "gray": {
-        "vehicleNumber": true,
-        "year": true,
-        "model": true,
-        "park": true,
-        "factoryNumber": true,
-        "livery": true
-      }
     },
     {
       "type": "Троллейбус",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "03.12.2026 09:02",
+  "updatedAt": "09.12.2026 11:34",
   "vehicles": [
     {
       "type": "Троллейбус",
@@ -143,13 +143,13 @@
       "writeoffDate": "11.2026",
       "note": "",
       "gray": {
-        "type": true,
-        "model": true,
-        "year": true,
-        "park": true,
-        "vehicleNumber": true,
-        "factoryNumber": true,
-        "writeoffDate": true
+        "type": false,
+        "model": false,
+        "year": false,
+        "park": false,
+        "vehicleNumber": false,
+        "factoryNumber": false,
+        "writeoffDate": false
       }
     },
     {
