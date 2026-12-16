@@ -1,5 +1,5 @@
 {
-  "updatedAt": "09.12.2026 11:31",
+  "updatedAt": "16.12.2026 10:40",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -2233,7 +2233,7 @@
       "park": "ТП1",
       "garageNumber": "26557",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -4993,7 +4993,7 @@
       "park": "АП5",
       "garageNumber": "43631",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -5389,7 +5389,7 @@
       "park": "АП5",
       "garageNumber": "15120",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -6217,7 +6217,7 @@
       "park": "АП6",
       "garageNumber": "34207",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -6289,7 +6289,7 @@
       "park": "АП6",
       "garageNumber": "15600",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "⇐ АП2 - 41548",
       "gray": {}
     },
@@ -6325,7 +6325,7 @@
       "park": "АП6",
       "garageNumber": "34223",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -6361,7 +6361,7 @@
       "park": "АП6",
       "garageNumber": "24317",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -6433,7 +6433,7 @@
       "park": "АП6",
       "garageNumber": "43346",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -6793,7 +6793,7 @@
       "park": "АП7",
       "garageNumber": "34649",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -7117,7 +7117,7 @@
       "park": "АП7",
       "garageNumber": "34703",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -7261,7 +7261,7 @@
       "park": "ТП1",
       "garageNumber": "11061",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -7309,7 +7309,7 @@
       "park": "ТП1",
       "garageNumber": "11312",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "⇐ 39240",
       "gray": {}
     },
@@ -7357,7 +7357,7 @@
       "park": "ТП1",
       "garageNumber": "39128",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -7621,7 +7621,7 @@
       "park": "ТП1",
       "garageNumber": "26379",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -7669,7 +7669,7 @@
       "park": "ТП1",
       "garageNumber": "26387",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -7993,7 +7993,7 @@
       "park": "ТП2",
       "garageNumber": "",
       "factoryNumber": "M0000458",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -8365,7 +8365,7 @@
       "park": "ТП2",
       "garageNumber": "41475",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "⇐ АП2",
       "gray": {}
     },
@@ -8845,7 +8845,7 @@
       "park": "ТП3",
       "garageNumber": "",
       "factoryNumber": "M0000491",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -8905,7 +8905,7 @@
       "park": "ТП3",
       "garageNumber": "",
       "factoryNumber": "M0000015",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -9061,7 +9061,7 @@
       "park": "ТП3",
       "garageNumber": "",
       "factoryNumber": "M0000046",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -9505,7 +9505,7 @@
       "park": "ТП5",
       "garageNumber": "",
       "factoryNumber": "M0000181",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -9589,7 +9589,7 @@
       "park": "ТП5",
       "garageNumber": "",
       "factoryNumber": "M0000188",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -9805,7 +9805,7 @@
       "park": "ТП5",
       "garageNumber": "",
       "factoryNumber": "M0000041",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -9877,7 +9877,7 @@
       "park": "ТП5",
       "garageNumber": "",
       "factoryNumber": "M0000053",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -10825,7 +10825,7 @@
       "park": "ТП2",
       "garageNumber": "",
       "factoryNumber": "L0000381",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -11533,7 +11533,7 @@
       "park": "АП5",
       "garageNumber": "25224",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "⇐ ТП3 - 3205",
       "gray": {}
     },
@@ -12937,7 +12937,7 @@
       "park": "АП6",
       "garageNumber": "24041",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -14929,7 +14929,7 @@
       "park": "ТП4",
       "garageNumber": "",
       "factoryNumber": "K0000202",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -14941,7 +14941,7 @@
       "park": "ТП4",
       "garageNumber": "",
       "factoryNumber": "K0000210",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -15301,7 +15301,7 @@
       "park": "АП5",
       "garageNumber": "24996",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -20857,7 +20857,7 @@
       "park": "АП7",
       "garageNumber": "34096",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -24901,7 +24901,7 @@
       "park": "ТрамП",
       "garageNumber": "",
       "factoryNumber": "0118",
-      "livery": "бирюзовый",
+      "livery": "🌲бирюзовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -25297,7 +25297,7 @@
       "park": "ТрамП",
       "garageNumber": "",
       "factoryNumber": "0078",
-      "livery": "бирюзовый",
+      "livery": "🌲бирюзовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -25717,7 +25717,7 @@
       "park": "ТрамП",
       "garageNumber": "",
       "factoryNumber": "0056",
-      "livery": "бирюзовый",
+      "livery": "🌲бирюзовый",
       "noteHtml": "",
       "gray": {}
     },
