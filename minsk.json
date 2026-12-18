@@ -1,5 +1,5 @@
 {
-  "updatedAt": "16.12.2026 10:40",
+  "updatedAt": "18.12.2026 07:40",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -5917,7 +5917,7 @@
       "park": "АП6",
       "garageNumber": "15512",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
@@ -8917,7 +8917,7 @@
       "park": "ТП3",
       "garageNumber": "",
       "factoryNumber": "M0000016",
-      "livery": "салатовый",
+      "livery": "🌲салатовый",
       "noteHtml": "",
       "gray": {}
     },
@@ -13237,7 +13237,7 @@
       "park": "АП7",
       "garageNumber": "24015",
       "factoryNumber": "",
-      "livery": "жёлтый",
+      "livery": "🌲жёлтый",
       "noteHtml": "",
       "gray": {}
     },
