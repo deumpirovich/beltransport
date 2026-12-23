@@ -1,5 +1,5 @@
 {
-  "updatedAt": "22.12.2026 14:24",
+  "updatedAt": "23.12.2026 15:56",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -82,7 +82,7 @@
       "garageNumber": "",
       "color": "салатовый",
       "gray": {
-        "vehicleNumber": true
+        "vehicleNumber": false
       }
     },
     {
