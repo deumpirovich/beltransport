@@ -1,6 +1,70 @@
 {
-  "updatedAt": "23.12.2026 15:56",
+  "updatedAt": "24.12.2026 11:21",
   "vehicles": [
+    {
+      "type": "ТУАХ",
+      "model": "МАЗ-303Т20",
+      "year": "2026",
+      "deliveryDate": "12.2026",
+      "park": "ТП5",
+      "licensePlate": "5158",
+      "factoryNumber": "",
+      "garageNumber": "",
+      "color": "салатовый",
+      "gray": {}
+    },
+    {
+      "type": "ТУАХ",
+      "model": "МАЗ-303Т20",
+      "year": "2026",
+      "deliveryDate": "12.2026",
+      "park": "ТП5",
+      "licensePlate": "5157",
+      "factoryNumber": "",
+      "garageNumber": "",
+      "color": "салатовый",
+      "gray": {
+        "vehicleNumber": true
+      }
+    },
+    {
+      "type": "ТУАХ",
+      "model": "МАЗ-303Т20",
+      "year": "2026",
+      "deliveryDate": "12.2026",
+      "park": "ТП5",
+      "licensePlate": "5156",
+      "factoryNumber": "",
+      "garageNumber": "",
+      "color": "салатовый",
+      "gray": {
+        "vehicleNumber": true
+      }
+    },
+    {
+      "type": "ТУАХ",
+      "model": "МАЗ-303Т20",
+      "year": "2026",
+      "deliveryDate": "12.2026",
+      "park": "ТП3",
+      "licensePlate": "3398",
+      "factoryNumber": "",
+      "garageNumber": "",
+      "color": "салатовый",
+      "gray": {}
+    },
+    {
+      "type": "ТУАХ",
+      "model": "МАЗ-303Т20",
+      "year": "2026",
+      "deliveryDate": "12.2026",
+      "park": "ТП3",
+      "licensePlate": "3397",
+      "factoryNumber": "",
+      "garageNumber": "",
+      "color": "салатовый",
+      "gray": {}
+    },
     {
       "type": "ТУАХ",
       "model": "МАЗ-303Т20",
@@ -36,7 +100,7 @@
       "deliveryDate": "12.2026",
       "park": "ТП5",
       "licensePlate": "5155",
-      "factoryNumber": "T0000229",
+      "factoryNumber": "",
       "garageNumber": "",
       "color": "салатовый",
       "gray": {
@@ -68,7 +132,7 @@
       "garageNumber": "",
       "color": "салатовый",
       "gray": {
-        "vehicleNumber": true
+        "vehicleNumber": false
       }
     },
     {
