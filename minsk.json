@@ -1,5 +1,5 @@
 {
-  "updatedAt": "24.12.2026 11:18",
+  "updatedAt": "25.12.2026 10:54",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -128,7 +128,7 @@
       "model": "МАЗ-303Т",
       "park": "ТП4",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "T0000222",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {
@@ -142,7 +142,7 @@
       "model": "МАЗ-303Т",
       "park": "ТП4",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "T0000205",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {
