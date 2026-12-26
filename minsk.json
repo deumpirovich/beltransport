@@ -1,5 +1,5 @@
 {
-  "updatedAt": "25.12.2026 13:07",
+  "updatedAt": "26.12.2026 13:55",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -20907,10 +20907,10 @@
       "year": "2013",
       "model": "МАЗ-203",
       "park": "АП7",
-      "garageNumber": "24325",
+      "garageNumber": "45161",
       "factoryNumber": "",
       "livery": "жёлтый",
-      "noteHtml": "⇐ АП2 - 14567",
+      "noteHtml": "⇐ 24325 ⇐ АП2 - 14567",
       "gray": {}
     },
     {
@@ -22311,10 +22311,10 @@
       "year": "2010",
       "model": "МАЗ-103",
       "park": "АП7",
-      "garageNumber": "13854",
+      "garageNumber": "45152",
       "factoryNumber": "",
       "livery": "жёлтый",
-      "noteHtml": "⇐ 34037",
+      "noteHtml": "⇐ 13854 ⇐ 34037",
       "gray": {}
     },
     {
