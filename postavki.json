@@ -1,6 +1,20 @@
 {
-  "updatedAt": "29.12.2026 09:51",
+  "updatedAt": "29.12.2026 18:35",
   "vehicles": [
+    {
+      "type": "ТУАХ",
+      "model": "МАЗ-303Т20",
+      "year": "2026",
+      "deliveryDate": "12.2026",
+      "park": "ТП4",
+      "licensePlate": "4345",
+      "factoryNumber": "",
+      "garageNumber": "",
+      "color": "салатовый",
+      "gray": {
+        "vehicleNumber": true
+      }
+    },
     {
       "type": "ТУАХ",
       "model": "МАЗ-303Т20",
