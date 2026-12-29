@@ -1,5 +1,5 @@
 {
-  "updatedAt": "27.12.2026 13:09",
+  "updatedAt": "29.12.2026 09:53",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -118,7 +118,7 @@
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {
-        "vehicleNumber": true
+        "vehicleNumber": false
       }
     },
     {
