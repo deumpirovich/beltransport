@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30.12.2026 12:37",
+  "updatedAt": "30.12.2026 17:46",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -22,7 +22,7 @@
       "deliveryDate": "12.2026",
       "park": "ТП2",
       "licensePlate": "2066",
-      "factoryNumber": "",
+      "factoryNumber": "T0000215",
       "garageNumber": "",
       "color": "салатовый",
       "gray": {}
@@ -34,7 +34,7 @@
       "deliveryDate": "12.2026",
       "park": "ТП2",
       "licensePlate": "2065",
-      "factoryNumber": "",
+      "factoryNumber": "T0000192",
       "garageNumber": "",
       "color": "салатовый",
       "gray": {}
@@ -124,7 +124,7 @@
       "deliveryDate": "12.2026",
       "park": "ТП2",
       "licensePlate": "2064",
-      "factoryNumber": "",
+      "factoryNumber": "T0000244",
       "garageNumber": "",
       "color": "салатовый",
       "gray": {
@@ -138,7 +138,7 @@
       "deliveryDate": "12.2026",
       "park": "ТП2",
       "licensePlate": "2063",
-      "factoryNumber": "",
+      "factoryNumber": "T0000206",
       "garageNumber": "",
       "color": "салатовый",
       "gray": {

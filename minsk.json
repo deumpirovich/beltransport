@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30.12.2026 12:37",
+  "updatedAt": "30.12.2026 17:45",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -22,11 +22,11 @@
       "model": "МАЗ-303Т",
       "park": "ТП2",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "T0000215",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {
-        "vehicleNumber": true
+        "vehicleNumber": false
       }
     },
     {
@@ -36,11 +36,11 @@
       "model": "МАЗ-303Т",
       "park": "ТП2",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "T0000192",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {
-        "vehicleNumber": true
+        "vehicleNumber": false
       }
     },
     {
@@ -128,7 +128,7 @@
       "model": "МАЗ-303Т",
       "park": "ТП2",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "T0000244",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {
@@ -142,7 +142,7 @@
       "model": "МАЗ-303Т",
       "park": "ТП2",
       "garageNumber": "",
-      "factoryNumber": "",
+      "factoryNumber": "T0000206",
       "livery": "салатовый",
       "noteHtml": "",
       "gray": {
