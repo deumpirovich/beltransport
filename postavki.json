@@ -1,5 +1,5 @@
 {
-  "updatedAt": "29.12.2026 20:01",
+  "updatedAt": "30.12.2026 12:37",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -166,7 +166,7 @@
       "deliveryDate": "12.2026",
       "park": "ТП4",
       "licensePlate": "4344",
-      "factoryNumber": "",
+      "factoryNumber": "T0000212",
       "garageNumber": "",
       "color": "салатовый",
       "gray": {
