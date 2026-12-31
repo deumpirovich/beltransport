@@ -1,6 +1,71 @@
 {
-  "updatedAt": "09.12.2026 11:34",
+  "updatedAt": "31.12.2026 13:11",
   "vehicles": [
+    {
+      "type": "Трамвай",
+      "model": "БКМ-60102",
+      "year": "2006",
+      "park": "ТрамП",
+      "licensePlate": "071",
+      "exNumber": "",
+      "garageNumber": "",
+      "factoryNumber": "0051",
+      "writeoffDate": "12.2026",
+      "note": "",
+      "gray": {}
+    },
+    {
+      "type": "Трамвай",
+      "model": "БКМ-60102",
+      "year": "2008",
+      "park": "ТрамП",
+      "licensePlate": "126",
+      "exNumber": "",
+      "garageNumber": "",
+      "factoryNumber": "0114",
+      "writeoffDate": "12.2026",
+      "note": "",
+      "gray": {}
+    },
+    {
+      "type": "Автобус",
+      "model": "МАЗ-107",
+      "year": "2008",
+      "park": "АП7",
+      "licensePlate": "АЕ8189-7",
+      "exNumber": "",
+      "garageNumber": "23396",
+      "factoryNumber": "",
+      "writeoffDate": "12.2026",
+      "note": "",
+      "gray": {}
+    },
+    {
+      "type": "Автобус",
+      "model": "МАЗ-206",
+      "year": "2008",
+      "park": "АП7",
+      "licensePlate": "АЕ8103-7",
+      "exNumber": "",
+      "garageNumber": "45063",
+      "factoryNumber": "",
+      "writeoffDate": "12.2026",
+      "note": "",
+      "gray": {}
+    },
+    {
+      "type": "Автобус",
+      "model": "МАЗ-103с",
+      "year": "2014",
+      "park": "АП7",
+      "licensePlate": "АО2212-7",
+      "exNumber": "",
+      "garageNumber": "44555",
+      "factoryNumber": "",
+      "writeoffDate": "12.2026",
+      "note": "",
+      "gray": {}
+    },
     {
       "type": "Троллейбус",
       "model": "БКМ-32100",

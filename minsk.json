@@ -1,5 +1,5 @@
 {
-  "updatedAt": "30.12.2026 17:45",
+  "updatedAt": "31.12.2026 13:12",
   "vehicles": [
     {
       "type": "ТУАХ",
@@ -19615,18 +19615,6 @@
     },
     {
       "type": "Автобус",
-      "vehicleNumber": "АО2212-7",
-      "year": "2014",
-      "model": "МАЗ-103c",
-      "park": "АП7",
-      "garageNumber": "44555",
-      "factoryNumber": "",
-      "livery": "жёлтый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Автобус",
       "vehicleNumber": "АО2214-7",
       "year": "2014",
       "model": "МАЗ-103c",
@@ -24595,18 +24583,6 @@
     },
     {
       "type": "Автобус",
-      "vehicleNumber": "АЕ8103-7",
-      "year": "2008",
-      "model": "МАЗ-206",
-      "park": "АП7",
-      "garageNumber": "45063",
-      "factoryNumber": "",
-      "livery": "жёлтый",
-      "noteHtml": "⇐ ТП1 - 12506",
-      "gray": {}
-    },
-    {
-      "type": "Автобус",
       "vehicleNumber": "АЕ8178-7",
       "year": "2008",
       "model": "МАЗ-103",
@@ -24624,18 +24600,6 @@
       "model": "МАЗ-107",
       "park": "АП7",
       "garageNumber": "33774",
-      "factoryNumber": "",
-      "livery": "жёлтый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Автобус",
-      "vehicleNumber": "АЕ8189-7",
-      "year": "2008",
-      "model": "МАЗ-107",
-      "park": "АП7",
-      "garageNumber": "23396",
       "factoryNumber": "",
       "livery": "жёлтый",
       "noteHtml": "",
@@ -25045,18 +25009,6 @@
       "park": "ТрамП",
       "garageNumber": "",
       "factoryNumber": "0113",
-      "livery": "бирюзовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Трамвай",
-      "vehicleNumber": "126",
-      "year": "2008",
-      "model": "БКМ-60102",
-      "park": "ТрамП",
-      "garageNumber": "",
-      "factoryNumber": "0114",
       "livery": "бирюзовый",
       "noteHtml": "",
       "gray": {}
@@ -25849,18 +25801,6 @@
       "park": "ТрамП",
       "garageNumber": "",
       "factoryNumber": "0050",
-      "livery": "бирюзовый",
-      "noteHtml": "",
-      "gray": {}
-    },
-    {
-      "type": "Трамвай",
-      "vehicleNumber": "071",
-      "year": "2006",
-      "model": "БКМ-60102",
-      "park": "ТрамП",
-      "garageNumber": "",
-      "factoryNumber": "0051",
       "livery": "бирюзовый",
       "noteHtml": "",
       "gray": {}
